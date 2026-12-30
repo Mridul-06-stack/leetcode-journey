@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/Mridul-06-stack/leetcode-journey/tree/master/0001-two-sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Mridul-06-stack/leetcode-journey/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0035-search-insert-position](https://github.com/Mridul-06-stack/leetcode-journey/tree/master/0035-search-insert-position) |
+| [0037-sudoku-solver](https://github.com/Mridul-06-stack/leetcode-journey/tree/master/0037-sudoku-solver) |
 | [0042-trapping-rain-water](https://github.com/Mridul-06-stack/leetcode-journey/tree/master/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/Mridul-06-stack/leetcode-journey/tree/master/0045-jump-game-ii) |
 | [0049-group-anagrams](https://github.com/Mridul-06-stack/leetcode-journey/tree/master/0049-group-anagrams) |
@@ -133,6 +134,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Mridul-06-stack/leetcode-journey/tree/master/0001-two-sum) |
+| [0037-sudoku-solver](https://github.com/Mridul-06-stack/leetcode-journey/tree/master/0037-sudoku-solver) |
 | [0049-group-anagrams](https://github.com/Mridul-06-stack/leetcode-journey/tree/master/0049-group-anagrams) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Mridul-06-stack/leetcode-journey/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/Mridul-06-stack/leetcode-journey/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
@@ -243,6 +245,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0037-sudoku-solver](https://github.com/Mridul-06-stack/leetcode-journey/tree/master/0037-sudoku-solver) |
 | [0063-unique-paths-ii](https://github.com/Mridul-06-stack/leetcode-journey/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/Mridul-06-stack/leetcode-journey/tree/master/0064-minimum-path-sum) |
 | [0085-maximal-rectangle](https://github.com/Mridul-06-stack/leetcode-journey/tree/master/0085-maximal-rectangle) |
@@ -401,6 +404,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Backtracking
 |  |
 | ------- |
+| [0037-sudoku-solver](https://github.com/Mridul-06-stack/leetcode-journey/tree/master/0037-sudoku-solver) |
 | [0077-combinations](https://github.com/Mridul-06-stack/leetcode-journey/tree/master/0077-combinations) |
 | [0113-path-sum-ii](https://github.com/Mridul-06-stack/leetcode-journey/tree/master/0113-path-sum-ii) |
 | [0257-binary-tree-paths](https://github.com/Mridul-06-stack/leetcode-journey/tree/master/0257-binary-tree-paths) |
@@ -573,4 +577,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/Mridul-06-stack/leetcode-journey/tree/master/3517-smallest-palindromic-rearrangement-i) |
+## Algorithm X
+|  |
+| ------- |
+| [0037-sudoku-solver](https://github.com/Mridul-06-stack/leetcode-journey/tree/master/0037-sudoku-solver) |
+## Dancing Links
+|  |
+| ------- |
+| [0037-sudoku-solver](https://github.com/Mridul-06-stack/leetcode-journey/tree/master/0037-sudoku-solver) |
 <!---LeetCode Topics End-->
